@@ -1,0 +1,141 @@
+{
+  "window_hours": 168,
+  "generated_at": "2026-10-16T10:30:53.211819+00:00",
+  "jobs": {
+    "how": "success_rate = SUCCEEDED / (SUCCEEDED + FAILED); retry_rate = jobs that needed a 2nd attempt / jobs started",
+    "success_rate": 1.0,
+    "retry_rate": 0.0,
+    "n": 1,
+    "by_type": [
+      {
+        "type": "analyze",
+        "n": 1,
+        "succeeded": 1,
+        "failed": 0,
+        "success_rate": 1.0,
+        "retry_rate": 0.0
+      }
+    ]
+  },
+  "stage_latency": [
+    {
+      "stage": "analyze",
+      "n": 13,
+      "p50_ms": 42045.0,
+      "p95_ms": 103736.0,
+      "max_ms": 459608.0
+    },
+    {
+      "stage": "analyze.confirm",
+      "n": 2,
+      "p50_ms": 9675.0,
+      "p95_ms": 83004.0,
+      "max_ms": 83004.0
+    },
+    {
+      "stage": "analyze.analysis",
+      "n": 14,
+      "p50_ms": 2.0,
+      "p95_ms": 75995.0,
+      "max_ms": 320242.0
+    },
+    {
+      "stage": "analyze.style",
+      "n": 1,
+      "p50_ms": 18050.0,
+      "p95_ms": 18050.0,
+      "max_ms": 18050.0
+    },
+    {
+      "stage": "analyze.inputs",
+      "n": 13,
+      "p50_ms": 6.0,
+      "p95_ms": 24.0,
+      "max_ms": 32.0
+    },
+    {
+      "stage": "analyze.crops",
+      "n": 14,
+      "p50_ms": 3.0,
+      "p95_ms": 4.0,
+      "max_ms": 13.0
+    },
+    {
+      "stage": "analyze.moodboard",
+      "n": 1,
+      "p50_ms": 4.0,
+      "p95_ms": 4.0,
+      "max_ms": 4.0
+    },
+    {
+      "stage": "analyze.scene",
+      "n": 1,
+      "p50_ms": 2.0,
+      "p95_ms": 2.0,
+      "max_ms": 2.0
+    }
+  ],
+  "supervision": {
+    "repair_rate": {
+      "value": 0.0,
+      "n": 1,
+      "how": "projects with at least one repair round / projects with a finished job"
+    },
+    "escalation_rate": {
+      "value": null,
+      "n": 0,
+      "how": "repair rounds that ended with a person deciding / repair rounds"
+    },
+    "review_items": 0,
+    "abstention": [
+      {
+        "agent": "orchestrator",
+        "value": null,
+        "n": 0,
+        "how": "rounds whose failure it classified UNKNOWN (abstained and escalated) / rounds"
+      },
+      {
+        "agent": "validator",
+        "value": null,
+        "n": 0,
+        "how": "rounds where it answered REVIEW_REQUIRED (could not vouch) / rounds it judged"
+      },
+      {
+        "agent": "watcher",
+        "value": null,
+        "n": 0,
+        "how": "not measured: the Watcher records no abstention signal"
+      }
+    ]
+  },
+  "queue": {
+    "how": "jobs waiting (QUEUED + RETRYING) and running, per lane, now",
+    "lanes": {}
+  },
+  "model_calls": [
+    {
+      "agent_id": "pipeline",
+      "provider": "ollama",
+      "model": "qwen2.5vl:3b",
+      "n": 5,
+      "errors": 0,
+      "input_tokens": 10681,
+      "output_tokens": 1016,
+      "truncated": 0,
+      "p50_ms": 4604.5,
+      "p95_ms": 75892.9,
+      "error_rate": 0.0,
+      "runaway_rate": 0.0
+    }
+  ],
+  "cost": {
+    "how": "credits recorded in the spend ledger (Meshy reads consumed_credits from its response); model tokens are under model_calls",
+    "by_provider": []
+  },
+  "gpu": {
+    "available": true,
+    "how": "nvidia-smi sampled every 15s",
+    "n": 0,
+    "latest": null
+  }
+}

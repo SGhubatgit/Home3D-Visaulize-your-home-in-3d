@@ -1,0 +1,159 @@
+{
+  "events": 13,
+  "lines": [
+    {
+      "category": "ai",
+      "provider": "ollama",
+      "model": "qwen2.5vl:3b",
+      "unit": "input_tokens",
+      "quantity": 9314.0,
+      "estimated_quantity": 0.0,
+      "events": 4,
+      "usd": null
+    },
+    {
+      "category": "ai",
+      "provider": "ollama",
+      "model": "qwen2.5vl:3b",
+      "unit": "output_tokens",
+      "quantity": 856.0,
+      "estimated_quantity": 0.0,
+      "events": 4,
+      "usd": null
+    },
+    {
+      "category": "gpu",
+      "provider": "local",
+      "model": "cuda:0",
+      "unit": "gpu_seconds",
+      "quantity": 148.944,
+      "estimated_quantity": 0.0,
+      "events": 2,
+      "usd": null
+    },
+    {
+      "category": "render",
+      "provider": "local",
+      "model": "cuda:0",
+      "unit": "gpu_seconds",
+      "quantity": 3.261,
+      "estimated_quantity": 0.0,
+      "events": 1,
+      "usd": null
+    },
+    {
+      "category": "storage",
+      "provider": "local-disk",
+      "model": "",
+      "unit": "bytes",
+      "quantity": 8698.0,
+      "estimated_quantity": 0.0,
+      "events": 2,
+      "usd": null
+    }
+  ],
+  "by_category": {
+    "ai": {
+      "usd": 0.0,
+      "priced": false,
+      "quantities": {
+        "input_tokens": 9314.0,
+        "output_tokens": 856.0
+      }
+    },
+    "meshy": {
+      "usd": 0.0,
+      "priced": true,
+      "quantities": {}
+    },
+    "gpu": {
+      "usd": 0.0,
+      "priced": false,
+      "quantities": {
+        "gpu_seconds": 148.944
+      }
+    },
+    "storage": {
+      "usd": 0.0,
+      "priced": false,
+      "quantities": {
+        "bytes": 8698.0
+      }
+    },
+    "render": {
+      "usd": 0.0,
+      "priced": false,
+      "quantities": {
+        "gpu_seconds": 3.261
+      }
+    }
+  },
+  "usd_priced_total": 0.0,
+  "fully_priced": false,
+  "unpriced": [
+    {
+      "category": "ai",
+      "provider": "ollama",
+      "model": "qwen2.5vl:3b",
+      "unit": "input_tokens",
+      "quantity": 9314.0
+    },
+    {
+      "category": "ai",
+      "provider": "ollama",
+      "model": "qwen2.5vl:3b",
+      "unit": "output_tokens",
+      "quantity": 856.0
+    },
+    {
+      "category": "gpu",
+      "provider": "local",
+      "model": "cuda:0",
+      "unit": "gpu_seconds",
+      "quantity": 148.94400000000002
+    },
+    {
+      "category": "render",
+      "provider": "local",
+      "model": "cuda:0",
+      "unit": "gpu_seconds",
+      "quantity": 3.261
+    },
+    {
+      "category": "storage",
+      "provider": "local-disk",
+      "model": "",
+      "unit": "bytes",
+      "quantity": 8698.0
+    }
+  ],
+  "project_id": "proj_17fb146714",
+  "how": "summed from cost_events only; money only from cited rates in pricing/rates.json, anything without one is listed under 'unpriced' in its own unit",
+  "by_agent": [
+    {
+      "agent_id": "pipeline",
+      "calls": 4,
+      "input_tokens": 9314,
+      "output_tokens": 856,
+      "share_of_tokens": 1.0
+    }
+  ],
+  "by_job": [
+    {
+      "job_id": "job_d1c53876e2",
+      "ai.input_tokens": 9314.0,
+      "ai.output_tokens": 856.0,
+      "gpu.gpu_seconds": 89.42
+    },
+    {
+      "job_id": "job_71631da4dd",
+      "gpu.gpu_seconds": 59.524,
+      "storage.bytes": 6526.0
+    },
+    {
+      "job_id": "job_a9aaea81f5",
+      "render.gpu_seconds": 3.261,
+      "storage.bytes": 2172.0
+    }
+  ]
+}

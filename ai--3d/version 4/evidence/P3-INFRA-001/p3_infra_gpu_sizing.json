@@ -1,0 +1,46 @@
+{
+  "method": "max device memory (nvidia-smi, sampled every 1 s) per GPU job type, from job_runs; slots = floor(card memory x 90% / heaviest job's peak), minimum 1",
+  "measured_at": "2026-10-16T15:04:07.392908+00:00",
+  "card": {
+    "name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "memory_total_mb": 4096.0
+  },
+  "n_runs": 4,
+  "job_types": [
+    {
+      "job_type": "analyze",
+      "resource_class": "GPU_INFERENCE",
+      "n": 1,
+      "duration_p50_ms": 131714,
+      "duration_max_ms": 131714,
+      "gpu_util_mean": 33.3,
+      "vram_peak_mb": 2922.0,
+      "vram_baseline_mb": 117.0,
+      "torch_peak_mb": 8.1
+    },
+    {
+      "job_type": "build",
+      "resource_class": "GPU_RENDER",
+      "n": 2,
+      "duration_p50_ms": 250,
+      "duration_max_ms": 6756,
+      "gpu_util_mean": 1.2,
+      "vram_peak_mb": 680.0,
+      "vram_baseline_mb": 0.0,
+      "torch_peak_mb": null
+    },
+    {
+      "job_type": "repaint_room",
+      "resource_class": "GPU_INFERENCE",
+      "n": 1,
+      "duration_p50_ms": 47341,
+      "duration_max_ms": 47341,
+      "gpu_util_mean": 39.9,
+      "vram_peak_mb": 3947.0,
+      "vram_baseline_mb": 0.0,
+      "torch_peak_mb": 3848.2
+    }
+  ],
+  "heaviest": "repaint_room",
+  "recommended_gpu_slots_per_device": 1
+}

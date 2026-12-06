@@ -1,0 +1,4 @@
+# aether-frontend/public/draco/ is three.js's Draco decoder, vendored byte for byte (a test pins that).
+# With core.autocrlf=true, Git on Windows rewrites line endings in .js files and silently changes the
+# bytes - it did, on 2026-10-04, adding 33 stray carriage returns. Never convert these files.
+aether-frontend/public/draco/* -text

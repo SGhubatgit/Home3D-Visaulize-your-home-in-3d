@@ -1,0 +1,12 @@
+{
+  "row": 5,
+  "status": "PASS",
+  "detection": "Blender validator +-25% -> verify scale check: 1 piece(s) flagged",
+  "category": "asset_failure",
+  "response": "REGENERATE (generate_elements dispatched)",
+  "user_experience": "Rebuilding a piece that didn't come out right",
+  "evidence": "render_verification.json scale=fail + asset_dimensions verdict + repair.requested event",
+  "fingerprint": "66298f72da2e59a3f003941fd6dbfa3f7d9410629863314c3f3415d8ec587b60",
+  "recorded_at": "2026-10-16T16:05:05Z",
+  "class": "PRODUCTION-PATH"
+}

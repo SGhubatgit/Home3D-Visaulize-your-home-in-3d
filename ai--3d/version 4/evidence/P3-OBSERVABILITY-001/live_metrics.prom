@@ -1,0 +1,28 @@
+# HELP allure_job_success_rate succeeded / finished jobs in the window
+# TYPE allure_job_success_rate gauge
+allure_job_success_rate 1.0
+# HELP allure_job_retry_rate jobs needing a second attempt / jobs started
+# TYPE allure_job_retry_rate gauge
+allure_job_retry_rate 0.0
+# HELP allure_repair_rate projects with a repair round / projects run
+# TYPE allure_repair_rate gauge
+allure_repair_rate 0.0
+# HELP allure_stage_latency_p95_ms stage latency p95
+# TYPE allure_stage_latency_p95_ms gauge
+allure_stage_latency_p95_ms{stage="analyze"} 103736.0
+allure_stage_latency_p95_ms{stage="analyze.confirm"} 83004.0
+allure_stage_latency_p95_ms{stage="analyze.analysis"} 75995.0
+allure_stage_latency_p95_ms{stage="analyze.style"} 18050.0
+allure_stage_latency_p95_ms{stage="analyze.inputs"} 24.0
+allure_stage_latency_p95_ms{stage="analyze.crops"} 4.0
+allure_stage_latency_p95_ms{stage="analyze.moodboard"} 4.0
+allure_stage_latency_p95_ms{stage="analyze.scene"} 2.0
+# HELP allure_model_calls model calls
+# TYPE allure_model_calls gauge
+allure_model_calls{agent="pipeline",provider="ollama",model="qwen2.5vl:3b"} 5
+# HELP allure_model_input_tokens input tokens
+# TYPE allure_model_input_tokens gauge
+allure_model_input_tokens{agent="pipeline",provider="ollama",model="qwen2.5vl:3b"} 10681
+# HELP allure_model_output_tokens output tokens
+# TYPE allure_model_output_tokens gauge
+allure_model_output_tokens{agent="pipeline",provider="ollama",model="qwen2.5vl:3b"} 1016

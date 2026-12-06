@@ -1,0 +1,12 @@
+{
+  "row": 12,
+  "status": "PASS",
+  "detection": "render verifier: render_matches_committed_scene=fail (1 piece changed after the render)",
+  "category": "validation_failure",
+  "response": "HUMAN_REVIEW (review item opened)",
+  "user_experience": "One thing to look at",
+  "evidence": "render_verification.json + render_mismatch verdict + review item + human_review.required event",
+  "fingerprint": "66298f72da2e59a3f003941fd6dbfa3f7d9410629863314c3f3415d8ec587b60",
+  "recorded_at": "2026-10-16T16:05:16Z",
+  "class": "PRODUCTION-PATH"
+}

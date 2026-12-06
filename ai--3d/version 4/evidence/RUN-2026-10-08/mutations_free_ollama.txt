@@ -1,0 +1,10 @@
+CAUGHT | never released | restored sha1-identical = True test_ollama_is_released_before_the_pipeline_allocates_anything
+CAUGHT | released on the CPU path too | restored sha1-identical = True test_the_cpu_path_leaves_ollama_alone
+CAUGHT | released only AFTER the model is on the GPU | restored sha1-identical = True test_ollama_is_released_before_the_pipeline_allocates_anything
+CAUGHT | asked but never waited (the 180 s version) | restored sha1-identical = True test_ollama_is_released_before_the_pipeline_allocates_anything
+CAUGHT | keep_alive left at the default | restored sha1-identical = True test_ollama_is_released_before_the_pipeline_allocates_anything
+CAUGHT | only an assumed model is released | restored sha1-identical = True test_whatever_ollama_reports_as_loaded_is_released
+CAUGHT | an idle Ollama is still sent unload requests | restored sha1-identical = True test_an_idle_ollama_costs_nothing
+CAUGHT | a hung Ollama is waited on for ever | restored sha1-identical = True 
+CAUGHT | an unreachable Ollama stops the painting | restored sha1-identical = True test_an_unreachable_ollama_does_not_stop_the_painting
+9/9 caught

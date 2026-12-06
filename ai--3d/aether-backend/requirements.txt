@@ -1,0 +1,18 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.8
+pydantic-settings>=2.4
+python-dotenv>=1.0
+httpx>=0.27
+python-multipart>=0.0.9
+pytest>=8.0
+Pillow>=10.4
+# Tests only: decodes the viewer's Draco geometry independently of the encoder (P2-VIEWER-002).
+DracoPy>=1.4
+# The real CLIP tokenizer (no torch needed): prompts.clip_tokens measures the SD prompt
+# budget with it. Without it the word estimate over-counts and test_room_prompt fails.
+transformers>=4.40,<5
+anthropic>=1.0
+# P3-OBSERVABILITY-001: traces and GenAI spans, stored in the app database
+opentelemetry-api==1.45.1
+opentelemetry-sdk==1.45.1

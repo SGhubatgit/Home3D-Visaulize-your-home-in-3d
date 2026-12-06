@@ -1,0 +1,10 @@
+﻿[cold] 2 runs, max concurrent on cuda:0: 1 (slots=1)
+   job_93d61ddcef worker=gpu_worker@SUNNY:pid7668 slot=0 5903 ms outcome=succeeded util mean/peak=0.0/0.0% VRAM baseline->peak=0.0->1103.0 MB torch=1024.0 MB
+   job_0b455bef98 worker=gpu_worker@SUNNY:pid7668 slot=0 2104 ms outcome=succeeded util mean/peak=0.0/0.0% VRAM baseline->peak=79.0->1103.0 MB torch=1024.0 MB
+   gaps between consecutive runs (ms): [38]  (never negative = never overlapped)
+[load] 4 runs, max concurrent on cuda:0: 1 (slots=1)
+   job_673e41f27d worker=gpu_worker@SUNNY:pid252 slot=0 8172 ms outcome=succeeded util mean/peak=0.0/0.0% VRAM baseline->peak=0.0->1615.0 MB torch=1536.0 MB
+   job_02949d5cf4 worker=gpu_worker@SUNNY:pid252 slot=0 4127 ms outcome=succeeded util mean/peak=0.0/0.0% VRAM baseline->peak=79.0->1615.0 MB torch=1536.0 MB
+   job_f2b9fa32bf worker=gpu_worker@SUNNY:pid252 slot=0 4121 ms outcome=succeeded util mean/peak=0.0/0.0% VRAM baseline->peak=79.0->1615.0 MB torch=1536.0 MB
+   job_6b9c5b8307 worker=gpu_worker@SUNNY:pid252 slot=0 4389 ms outcome=succeeded util mean/peak=0.0/0.0% VRAM baseline->peak=79.0->1615.0 MB torch=1536.0 MB
+   gaps between consecutive runs (ms): [39, 23, 23]  (never negative = never overlapped)

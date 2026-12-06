@@ -1,0 +1,58 @@
+{
+  "project": "proj_553cb09794",
+  "target": 0.95,
+  "tolerance_m": 1.0,
+  "iterations": [
+    {
+      "coverage": 0.75,
+      "placement": 1.0,
+      "placement_strict": 1.0,
+      "orientation": 1.0,
+      "oriented_pieces": 0,
+      "wrong_way": [],
+      "assets": 1.0,
+      "accuracy": 0.938,
+      "occluded": [
+        "open_win_kitchen.frame-1",
+        "obj_19e3cd7e7d",
+        "obj_33e53e194d",
+        "obj_f0a19d6d92",
+        "obj_d5e1aef40c"
+      ],
+      "never_in_frame": [],
+      "without_a_mesh": [],
+      "offsets_m": [],
+      "measured_pieces": 0,
+      "n": 1,
+      "lever": "baseline",
+      "knobs": {},
+      "seconds": 93.4
+    }
+  ],
+  "stopped_because": "levers exhausted at 94%",
+  "best": {
+    "coverage": 0.75,
+    "placement": 1.0,
+    "placement_strict": 1.0,
+    "orientation": 1.0,
+    "oriented_pieces": 0,
+    "wrong_way": [],
+    "assets": 1.0,
+    "accuracy": 0.938,
+    "occluded": [
+      "open_win_kitchen.frame-1",
+      "obj_19e3cd7e7d",
+      "obj_33e53e194d",
+      "obj_f0a19d6d92",
+      "obj_d5e1aef40c"
+    ],
+    "never_in_frame": [],
+    "without_a_mesh": [],
+    "offsets_m": [],
+    "measured_pieces": 0,
+    "n": 1,
+    "lever": "baseline",
+    "knobs": {},
+    "seconds": 93.4
+  }
+}

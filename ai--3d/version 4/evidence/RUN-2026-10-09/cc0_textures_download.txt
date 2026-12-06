@@ -1,0 +1,42 @@
+
+MODELS (Poly Haven, CC0 1.0)
+
+MATERIALS (Poly Haven, CC0 1.0)
+  herringbone_parquet               2k     9.3 MB  -> wood_oak_herringbone [color, normal, roughness, ao]
+  laminate_floor_02                 2k    10.0 MB  -> wood_oak [color, normal, roughness, ao]
+  dark_wooden_planks                2k     9.7 MB  -> wood_dark [color, normal, roughness, ao]
+  plank_flooring_02                 2k     8.6 MB  -> wood_walnut [color, normal, roughness, ao]
+  floor_tiles_06                    2k     4.0 MB  -> tile_ivory [color, normal, roughness, ao]
+  granite_tile                      2k    10.0 MB  -> stone_granite [color, normal, roughness, ao]
+  plastered_wall                    2k    11.0 MB  -> paint_white [color, normal, roughness, ao]
+  beige_wall_001                    2k     2.2 MB  -> plaster_lime [color, normal, roughness, ao]
+  patterned_plaster_wall            2k    11.3 MB  -> plaster_patterned [color, normal, roughness, ao]
+  oak_veneer_01                     1k     2.4 MB  -> veneer_oak [color, normal, roughness, ao]
+  walnut_veneer                     1k     2.0 MB  -> veneer_walnut [color, normal, roughness, ao]
+  velour_velvet                     1k     3.1 MB  -> fabric_velvet [color, normal, roughness, ao]
+  wool_boucle                       1k     4.7 MB  -> fabric_boucle [color, normal, roughness, ao]
+  rough_linen                       1k     3.9 MB  -> fabric_linen [color, normal, roughness, ao]
+  brown_leather                     1k     2.5 MB  -> leather_tan [color, normal, roughness, ao]
+  leather_white                     1k     3.0 MB  -> leather_white [color, normal, roughness, ao]
+
+TOTAL 0 models + 16 texture sets =   97.7 MB
+DL herringbone_parquet (2k) … OK [color, normal, roughness, ao]
+DL laminate_floor_02 (2k) … OK [color, normal, roughness, ao]
+DL dark_wooden_planks (2k) … OK [color, normal, roughness, ao]
+DL plank_flooring_02 (2k) … OK [color, normal, roughness, ao]
+DL floor_tiles_06 (2k) … OK [color, normal, roughness, ao]
+DL granite_tile (2k) … OK [color, normal, roughness, ao]
+DL plastered_wall (2k) … OK [color, normal, roughness, ao]
+DL beige_wall_001 (2k) … OK [color, normal, roughness, ao]
+DL patterned_plaster_wall (2k) … OK [color, normal, roughness, ao]
+DL oak_veneer_01 (1k) … OK [color, normal, roughness, ao]
+DL walnut_veneer (1k) … OK [color, normal, roughness, ao]
+DL velour_velvet (1k) … OK [color, normal, roughness, ao]
+DL wool_boucle (1k) … OK [color, normal, roughness, ao]
+DL rough_linen (1k) … OK [color, normal, roughness, ao]
+DL brown_leather (1k) … OK [color, normal, roughness, ao]
+DL leather_white (1k) … OK [color, normal, roughness, ao]
+
+Done. Restart the backend (or it picks the registry up on next request).
+
+[exited with code 0]

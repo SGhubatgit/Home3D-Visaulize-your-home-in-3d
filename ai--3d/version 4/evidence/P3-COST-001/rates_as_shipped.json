@@ -1,0 +1,4 @@
+{
+  "_comment": "P3-COST-001. Every rate MUST cite source_url and retrieved_on (YYYY-MM-DD); app/costs/pricing.py refuses one that does not. No rate has been looked up yet, so every cost is reported in its own unit (credits, tokens, GPU-seconds, bytes) and marked unpriced. Add a rate only from a current, cited source.",
+  "rates": []
+}

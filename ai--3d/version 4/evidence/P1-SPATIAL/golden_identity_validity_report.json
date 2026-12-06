@@ -1,0 +1,452 @@
+{
+  "project_id": "proj_847d10e844",
+  "scene_version": 1,
+  "objects": 44,
+  "identity_source": {
+    "element": 0,
+    "planner": 44
+  },
+  "hard_violations": 0,
+  "rows": [
+    {
+      "object_id": "obj_1b0a0ec68b",
+      "name": "bed",
+      "room_id": "bedroom",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": "cat_bed_queen",
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_56d0645871",
+      "name": "kitchen counter",
+      "room_id": "kitchen",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": null,
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_073e4e6b22",
+      "name": "sofa",
+      "room_id": "living_room",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": "cat_sofa_3s",
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_69cee417c7",
+      "name": "bed",
+      "room_id": "master_bedroom",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": "cat_bed_queen",
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_d0c7c76361",
+      "name": "wardrobe",
+      "room_id": "bedroom",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": "cat_wardrobe",
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_3302ca2053",
+      "name": "fridge",
+      "room_id": "kitchen",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": null,
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_0177af528c",
+      "name": "tv unit",
+      "room_id": "living_room",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": "cat_tv_unit",
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_2dbc544ff7",
+      "name": "wardrobe",
+      "room_id": "master_bedroom",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": "cat_wardrobe",
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_71735a9b0f",
+      "name": "bedside table",
+      "room_id": "bedroom",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": "cat_bedside",
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_36b7ccc893",
+      "name": "bedside table",
+      "room_id": "bedroom",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": "cat_bedside",
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_5cf07b26a9",
+      "name": "coffee table",
+      "room_id": "living_room",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": "cat_coffee_table",
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_de0669263f",
+      "name": "bedside table",
+      "room_id": "master_bedroom",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": "cat_bedside",
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_f6e64e62c2",
+      "name": "bedside table",
+      "room_id": "master_bedroom",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": "cat_bedside",
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_1c31839ec6",
+      "name": "dining table",
+      "room_id": "living_room",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": "cat_dining_table",
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_76afe33265",
+      "name": "plant",
+      "room_id": "living_room",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": "cat_plant",
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_3510cd60bf",
+      "name": "rug",
+      "room_id": "bedroom",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": "cat_rug",
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_7fbebd17d6",
+      "name": "rug",
+      "room_id": "living_room",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": "cat_rug",
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_ca4b076a23",
+      "name": "rug",
+      "room_id": "master_bedroom",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": "cat_rug",
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_15374c7114",
+      "name": "chair",
+      "room_id": "living_room",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": "cat_chair",
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_0d1e435d80",
+      "name": "chair",
+      "room_id": "living_room",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": "cat_chair",
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_5845f43953",
+      "name": "chair",
+      "room_id": "living_room",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": "cat_chair",
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_6dba67526f",
+      "name": "chair",
+      "room_id": "living_room",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": "cat_chair",
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_da193d94ba",
+      "name": "dresser",
+      "room_id": "master_bedroom",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": null,
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_2198060422",
+      "name": "armchair",
+      "room_id": "living_room",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": "cat_armchair",
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_dfc2830ad6",
+      "name": "floor lamp",
+      "room_id": "living_room",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": "cat_floor_lamp",
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_451c43a5e4",
+      "name": "table lamp",
+      "room_id": "bedroom",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": null,
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_c22455d7d1",
+      "name": "table lamp",
+      "room_id": "bedroom",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": null,
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_486506254a",
+      "name": "table lamp",
+      "room_id": "master_bedroom",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": null,
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_b1cebe37f4",
+      "name": "table lamp",
+      "room_id": "master_bedroom",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": null,
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_a96afaede0",
+      "name": "curtains",
+      "room_id": "bedroom",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": null,
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_aad1a3ba47",
+      "name": "curtains",
+      "room_id": "living_room",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": null,
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_013fa5927d",
+      "name": "curtains",
+      "room_id": "master_bedroom",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": null,
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_f0f8f47d97",
+      "name": "armchair",
+      "room_id": "master_bedroom",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": "cat_armchair",
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_5542b64455",
+      "name": "side table",
+      "room_id": "living_room",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": null,
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_0b67d675a9",
+      "name": "plant",
+      "room_id": "bedroom",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": "cat_plant",
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_210cefe35d",
+      "name": "plant",
+      "room_id": "master_bedroom",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": "cat_plant",
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_0a9c768e9b",
+      "name": "wall art",
+      "room_id": "living_room",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": null,
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_e9d8add90a",
+      "name": "wall art",
+      "room_id": "master_bedroom",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": null,
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_650b5902df",
+      "name": "books",
+      "room_id": "living_room",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": null,
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_b1f88a785c",
+      "name": "pillows",
+      "room_id": "living_room",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": null,
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_84f6e2fc93",
+      "name": "pillows",
+      "room_id": "living_room",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": null,
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_1633dea231",
+      "name": "kitchen island",
+      "room_id": "kitchen",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": null,
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_bb27bb3604",
+      "name": "bar stool",
+      "room_id": "kitchen",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": null,
+      "hard_violations": []
+    },
+    {
+      "object_id": "obj_3fcc1d8fba",
+      "name": "bar stool",
+      "room_id": "kitchen",
+      "identity_source": "planner",
+      "element_id": null,
+      "instance_id": null,
+      "asset_id": null,
+      "hard_violations": []
+    }
+  ]
+}

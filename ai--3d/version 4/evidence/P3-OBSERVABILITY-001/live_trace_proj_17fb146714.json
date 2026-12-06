@@ -1,0 +1,330 @@
+[
+  {
+    "span_id": "8fda76c94a7e076f",
+    "trace_id": "905470cdf97076d7f5b35f97aa8d21ba",
+    "parent_span_id": "",
+    "name": "job analyze",
+    "kind": "INTERNAL",
+    "start_ns": 1792146021729380900,
+    "end_ns": 1792146125502328200,
+    "duration_ms": 103772.9,
+    "status": "UNSET",
+    "status_message": "",
+    "job_id": "job_158f63d3f1",
+    "attributes": {
+      "allure.attempt": 1,
+      "allure.correlation_id": "cid_fa8bde9d2255",
+      "allure.job_id": "job_158f63d3f1",
+      "allure.job_type": "analyze",
+      "allure.lane": "render",
+      "allure.max_attempts": 2,
+      "allure.outcome": "succeeded",
+      "allure.project_id": "proj_17fb146714"
+    }
+  },
+  {
+    "span_id": "db276c79095f0ec2",
+    "trace_id": "905470cdf97076d7f5b35f97aa8d21ba",
+    "parent_span_id": "8fda76c94a7e076f",
+    "name": "stage analyze.inputs",
+    "kind": "INTERNAL",
+    "start_ns": 1792146021729396800,
+    "end_ns": 1792146021730229900,
+    "duration_ms": 0.8,
+    "status": "UNSET",
+    "status_message": "",
+    "job_id": "job_158f63d3f1",
+    "attributes": {
+      "allure.correlation_id": "cid_fa8bde9d2255",
+      "allure.job_id": "job_158f63d3f1",
+      "allure.project_id": "proj_17fb146714",
+      "allure.stage": "analyze.inputs",
+      "allure.status": "progress"
+    }
+  },
+  {
+    "span_id": "193b2d95338001e7",
+    "trace_id": "905470cdf97076d7f5b35f97aa8d21ba",
+    "parent_span_id": "8fda76c94a7e076f",
+    "name": "stage analyze.analysis",
+    "kind": "INTERNAL",
+    "start_ns": 1792146021730229900,
+    "end_ns": 1792146097726074900,
+    "duration_ms": 75995.8,
+    "status": "UNSET",
+    "status_message": "",
+    "job_id": "job_158f63d3f1",
+    "attributes": {
+      "allure.correlation_id": "cid_fa8bde9d2255",
+      "allure.job_id": "job_158f63d3f1",
+      "allure.project_id": "proj_17fb146714",
+      "allure.stage": "analyze.analysis",
+      "allure.status": "progress"
+    }
+  },
+  {
+    "span_id": "52e08e4c206afe73",
+    "trace_id": "905470cdf97076d7f5b35f97aa8d21ba",
+    "parent_span_id": "8fda76c94a7e076f",
+    "name": "chat qwen2.5vl:3b",
+    "kind": "CLIENT",
+    "start_ns": 1792146021816692700,
+    "end_ns": 1792146097709633000,
+    "duration_ms": 75892.9,
+    "status": "UNSET",
+    "status_message": "",
+    "job_id": "job_158f63d3f1",
+    "attributes": {
+      "allure.agent_id": "pipeline",
+      "allure.correlation_id": "cid_fa8bde9d2255",
+      "allure.duration_ms": 75893,
+      "allure.generation_status": "complete",
+      "allure.images": 2,
+      "allure.job_id": "job_158f63d3f1",
+      "allure.project_id": "proj_17fb146714",
+      "allure.prompt_version": "prompts@b7290c6af4",
+      "allure.provider": "ollama",
+      "allure.stage": "analyze_input",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.provider.name": "ollama",
+      "gen_ai.request.model": "qwen2.5vl:3b",
+      "gen_ai.response.finish_reasons": [
+        "stop"
+      ],
+      "gen_ai.usage.input_tokens": 3013,
+      "gen_ai.usage.output_tokens": 704
+    }
+  },
+  {
+    "span_id": "ddb23ffb5a4f424a",
+    "trace_id": "905470cdf97076d7f5b35f97aa8d21ba",
+    "parent_span_id": "8fda76c94a7e076f",
+    "name": "stage analyze.confirm",
+    "kind": "INTERNAL",
+    "start_ns": 1792146097726074900,
+    "end_ns": 1792146107402055200,
+    "duration_ms": 9676.0,
+    "status": "UNSET",
+    "status_message": "",
+    "job_id": "job_158f63d3f1",
+    "attributes": {
+      "allure.correlation_id": "cid_fa8bde9d2255",
+      "allure.job_id": "job_158f63d3f1",
+      "allure.project_id": "proj_17fb146714",
+      "allure.stage": "analyze.confirm",
+      "allure.status": "warning"
+    }
+  },
+  {
+    "span_id": "aeb01ad982adf3d1",
+    "trace_id": "905470cdf97076d7f5b35f97aa8d21ba",
+    "parent_span_id": "8fda76c94a7e076f",
+    "name": "chat qwen2.5vl:3b",
+    "kind": "CLIENT",
+    "start_ns": 1792146098026868300,
+    "end_ns": 1792146102631389300,
+    "duration_ms": 4604.5,
+    "status": "UNSET",
+    "status_message": "",
+    "job_id": "job_158f63d3f1",
+    "attributes": {
+      "allure.agent_id": "pipeline",
+      "allure.correlation_id": "cid_fa8bde9d2255",
+      "allure.duration_ms": 4604,
+      "allure.generation_status": "complete",
+      "allure.images": 1,
+      "allure.job_id": "job_158f63d3f1",
+      "allure.project_id": "proj_17fb146714",
+      "allure.prompt_version": "prompts@b7290c6af4",
+      "allure.provider": "ollama",
+      "allure.stage": "check_element_crop",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.provider.name": "ollama",
+      "gen_ai.request.model": "qwen2.5vl:3b",
+      "gen_ai.response.finish_reasons": [
+        "stop"
+      ],
+      "gen_ai.usage.input_tokens": 1394,
+      "gen_ai.usage.output_tokens": 37
+    }
+  },
+  {
+    "span_id": "39de32dc193d99b1",
+    "trace_id": "905470cdf97076d7f5b35f97aa8d21ba",
+    "parent_span_id": "8fda76c94a7e076f",
+    "name": "chat qwen2.5vl:3b",
+    "kind": "CLIENT",
+    "start_ns": 1792146102642441000,
+    "end_ns": 1792146104909663000,
+    "duration_ms": 2267.2,
+    "status": "UNSET",
+    "status_message": "",
+    "job_id": "job_158f63d3f1",
+    "attributes": {
+      "allure.agent_id": "pipeline",
+      "allure.correlation_id": "cid_fa8bde9d2255",
+      "allure.duration_ms": 2267,
+      "allure.generation_status": "complete",
+      "allure.images": 1,
+      "allure.job_id": "job_158f63d3f1",
+      "allure.project_id": "proj_17fb146714",
+      "allure.prompt_version": "prompts@b7290c6af4",
+      "allure.provider": "ollama",
+      "allure.stage": "check_element_crop",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.provider.name": "ollama",
+      "gen_ai.request.model": "qwen2.5vl:3b",
+      "gen_ai.response.finish_reasons": [
+        "stop"
+      ],
+      "gen_ai.usage.input_tokens": 1394,
+      "gen_ai.usage.output_tokens": 37
+    }
+  },
+  {
+    "span_id": "92551f173ceb65d2",
+    "trace_id": "905470cdf97076d7f5b35f97aa8d21ba",
+    "parent_span_id": "8fda76c94a7e076f",
+    "name": "chat qwen2.5vl:3b",
+    "kind": "CLIENT",
+    "start_ns": 1792146104927934200,
+    "end_ns": 1792146107400376800,
+    "duration_ms": 2472.4,
+    "status": "UNSET",
+    "status_message": "",
+    "job_id": "job_158f63d3f1",
+    "attributes": {
+      "allure.agent_id": "pipeline",
+      "allure.correlation_id": "cid_fa8bde9d2255",
+      "allure.duration_ms": 2472,
+      "allure.generation_status": "complete",
+      "allure.images": 1,
+      "allure.job_id": "job_158f63d3f1",
+      "allure.project_id": "proj_17fb146714",
+      "allure.prompt_version": "prompts@b7290c6af4",
+      "allure.provider": "ollama",
+      "allure.stage": "check_element_crop",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.provider.name": "ollama",
+      "gen_ai.request.model": "qwen2.5vl:3b",
+      "gen_ai.response.finish_reasons": [
+        "stop"
+      ],
+      "gen_ai.usage.input_tokens": 1394,
+      "gen_ai.usage.output_tokens": 37
+    }
+  },
+  {
+    "span_id": "a2209c10e6717b21",
+    "trace_id": "905470cdf97076d7f5b35f97aa8d21ba",
+    "parent_span_id": "8fda76c94a7e076f",
+    "name": "stage analyze.crops",
+    "kind": "INTERNAL",
+    "start_ns": 1792146107402055200,
+    "end_ns": 1792146107405586300,
+    "duration_ms": 3.5,
+    "status": "UNSET",
+    "status_message": "",
+    "job_id": "job_158f63d3f1",
+    "attributes": {
+      "allure.correlation_id": "cid_fa8bde9d2255",
+      "allure.job_id": "job_158f63d3f1",
+      "allure.project_id": "proj_17fb146714",
+      "allure.stage": "analyze.crops",
+      "allure.status": "progress"
+    }
+  },
+  {
+    "span_id": "20f291fca801801a",
+    "trace_id": "905470cdf97076d7f5b35f97aa8d21ba",
+    "parent_span_id": "8fda76c94a7e076f",
+    "name": "stage analyze.style",
+    "kind": "INTERNAL",
+    "start_ns": 1792146107405586300,
+    "end_ns": 1792146125456582500,
+    "duration_ms": 18051.0,
+    "status": "UNSET",
+    "status_message": "",
+    "job_id": "job_158f63d3f1",
+    "attributes": {
+      "allure.correlation_id": "cid_fa8bde9d2255",
+      "allure.job_id": "job_158f63d3f1",
+      "allure.project_id": "proj_17fb146714",
+      "allure.stage": "analyze.style",
+      "allure.status": "progress"
+    }
+  },
+  {
+    "span_id": "365dba7b7ae41117",
+    "trace_id": "905470cdf97076d7f5b35f97aa8d21ba",
+    "parent_span_id": "8fda76c94a7e076f",
+    "name": "chat qwen2.5vl:3b",
+    "kind": "CLIENT",
+    "start_ns": 1792146107465001300,
+    "end_ns": 1792146125447778200,
+    "duration_ms": 17982.8,
+    "status": "UNSET",
+    "status_message": "",
+    "job_id": "job_158f63d3f1",
+    "attributes": {
+      "allure.agent_id": "pipeline",
+      "allure.correlation_id": "cid_fa8bde9d2255",
+      "allure.duration_ms": 17982,
+      "allure.generation_status": "complete",
+      "allure.images": 2,
+      "allure.job_id": "job_158f63d3f1",
+      "allure.project_id": "proj_17fb146714",
+      "allure.prompt_version": "prompts@b7290c6af4",
+      "allure.provider": "ollama",
+      "allure.stage": "create_style_spec",
+      "gen_ai.operation.name": "chat",
+      "gen_ai.provider.name": "ollama",
+      "gen_ai.request.model": "qwen2.5vl:3b",
+      "gen_ai.response.finish_reasons": [
+        "stop"
+      ],
+      "gen_ai.usage.input_tokens": 3486,
+      "gen_ai.usage.output_tokens": 201
+    }
+  },
+  {
+    "span_id": "9b21c962026ee4cb",
+    "trace_id": "905470cdf97076d7f5b35f97aa8d21ba",
+    "parent_span_id": "8fda76c94a7e076f",
+    "name": "stage analyze.scene",
+    "kind": "INTERNAL",
+    "start_ns": 1792146125456582500,
+    "end_ns": 1792146125458666900,
+    "duration_ms": 2.1,
+    "status": "UNSET",
+    "status_message": "",
+    "job_id": "job_158f63d3f1",
+    "attributes": {
+      "allure.correlation_id": "cid_fa8bde9d2255",
+      "allure.job_id": "job_158f63d3f1",
+      "allure.project_id": "proj_17fb146714",
+      "allure.stage": "analyze.scene",
+      "allure.status": "progress"
+    }
+  },
+  {
+    "span_id": "a58164b7aba85a85",
+    "trace_id": "905470cdf97076d7f5b35f97aa8d21ba",
+    "parent_span_id": "8fda76c94a7e076f",
+    "name": "stage analyze.moodboard",
+    "kind": "INTERNAL",
+    "start_ns": 1792146125458666900,
+    "end_ns": 1792146125463510900,
+    "duration_ms": 4.8,
+    "status": "UNSET",
+    "status_message": "",
+    "job_id": "job_158f63d3f1",
+    "attributes": {
+      "allure.correlation_id": "cid_fa8bde9d2255",
+      "allure.job_id": "job_158f63d3f1",
+      "allure.project_id": "proj_17fb146714",
+      "allure.stage": "analyze.moodboard",
+      "allure.status": "progress"
+    }
+  }
+]

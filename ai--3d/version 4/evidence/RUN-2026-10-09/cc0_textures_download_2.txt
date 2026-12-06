@@ -1,0 +1,26 @@
+﻿
+MODELS (Poly Haven, CC0 1.0)
+
+MATERIALS (Poly Haven / ambientCG, CC0 1.0)
+  marble_01                         2k     3.0 MB  -> marble [color, normal, roughness, ao]
+  terrazzo_tiles                    2k     8.3 MB  -> terrazzo [color, normal, roughness, ao]
+  Metal042A                         1K  (zip)     -> metal_brass [ambientCG]
+
+TOTAL 0 models + 3 texture sets =   11.3 MB
+DL marble_01 (2k) … OK [color, normal, roughness, ao]
+DL terrazzo_tiles (2k) … OK [color, normal, roughness, ao]
+DL Metal042A (1K) … OK [color, normal, roughness]
+
+Done. Restart the backend (or it picks the registry up on next request).
+
+MODELS (Poly Haven, CC0 1.0)
+
+MATERIALS (Poly Haven / ambientCG, CC0 1.0)
+  Marble014                         2K  (zip)     -> marble [ambientCG]
+  Terrazzo011                       2K  (zip)     -> terrazzo [ambientCG]
+
+TOTAL 0 models + 2 texture sets =    0.0 MB
+DL Marble014 (2K) … OK [color, normal, roughness]
+DL Terrazzo011 (2K) … OK [color, normal, roughness]
+
+Done. Restart the backend (or it picks the registry up on next request).

@@ -1,0 +1,4 @@
+{"provider": "gemini", "outcome": "failed", "latency_ms": 2043, "at": "2026-10-08T16:26:52Z", "error": "GeminiError: smoke: HTTP 403 on gemini-3.5-flash-lite: {   \"error\": {     \"code\": 403,     \"message\": \"Your project has been denied access. Please contact support.\",     \"status\": \"PERMISSION_DENIED\"   } } "}
+{"provider": "qwen", "outcome": "passed", "latency_ms": 8908, "at": "2026-10-08T16:27:02Z", "cost": "local"}
+{"provider": "meshy", "outcome": "passed", "latency_ms": 1115, "at": "2026-10-08T16:27:03Z", "cost": "0 credits (balance only)", "balance": 2295}
+{"provider": "blender", "outcome": "passed", "latency_ms": 56505, "at": "2026-10-08T16:28:00Z", "cost": "local GPU", "device": "GPU"}

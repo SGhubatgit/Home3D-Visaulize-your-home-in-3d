@@ -1,0 +1,4 @@
+﻿no worker: 20 API calls, all ok=True, median 7 ms; GPU jobs: ['QUEUED', 'QUEUED']
+worker started by hand (pid 25800): jobs ['SUCCEEDED', 'SUCCEEDED'] 9s after it started
+since_ns 1792163091479594500
+job_ids job_93d61ddcef,job_0b455bef98

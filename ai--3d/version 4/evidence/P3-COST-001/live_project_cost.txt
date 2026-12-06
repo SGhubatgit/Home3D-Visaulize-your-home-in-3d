@@ -1,0 +1,13 @@
+﻿13 cost events � fully priced: False � priced total $0.0
+  ai       9314 input_tokens, 856 output_tokens
+  meshy    -
+  gpu      148.944 gpu_seconds
+  render   3.261 gpu_seconds
+  storage  8698 bytes
+    line: ai/ollama/qwen2.5vl:3b 9314 input_tokens (4 event(s)) usd=None
+    line: ai/ollama/qwen2.5vl:3b 856 output_tokens (4 event(s)) usd=None
+    line: gpu/local/cuda:0 148.944 gpu_seconds (2 event(s)) usd=None
+    line: render/local/cuda:0 3.261 gpu_seconds (1 event(s)) usd=None
+    line: storage/local-disk/- 8698 bytes (2 event(s)) usd=None
+  by agent: [('pipeline', 4, 9314, 856, 1.0)]
+  by job: [{"job_id": "job_d1c53876e2", "ai.input_tokens": 9314.0, "ai.output_tokens": 856.0, "gpu.gpu_seconds": 89.42}, {"job_id": "job_71631da4dd", "gpu.gpu_seconds": 59.524, "storage.bytes": 6526.0}, {"job_id": "job_a9aaea81f5", "render.gpu_seconds": 3.261, "storage.bytes": 2172.0}]

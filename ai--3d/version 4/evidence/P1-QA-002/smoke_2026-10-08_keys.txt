@@ -1,0 +1,17 @@
+P1-QA-002 real-provider smoke, 2026-10-08, keys from aether-backend/.env (git-ignored; values never printed)
+
+meshy   PASSED  test_meshy_balance_costs_nothing_and_answers   (balance call, 0 credits spent; balance 2295)
+gemini  FAILED  test_gemini_answers_one_structured_call
+        HTTP 403 on gemini-3.5-flash-lite: "Your project has been denied access. Please contact support." (PERMISSION_DENIED)
+        Diagnosis: the key is valid (GET /v1beta/models -> 200, 50 models); generation is refused for the whole
+        Google project - gemini-flash-latest also 403; older models 404 "no longer available to new users".
+        The key format is correct: since 2026 AI Studio issues "AQ." Auth keys (corrected - an earlier note here
+        wrongly called the format unusual). Per Google staff on discuss.ai.google.dev, this 403 means an automated
+        flag on the account, common on unbilled free-tier projects. Fix (not in code): complete age, phone and
+        2-Step verification on the Google account, check the free-tier model on the rate-limit dashboard, then create
+        a new key; or add prepayment credits / a billing account (which ends the free tier).
+blender PASSED  (2026-09-26, 2026-09-27)
+qwen    PASSED  (2026-09-27, ollama qwen2.5vl:3b)
+anthropic SKIPPED (no key; no free tier)
+
+Covered live: 3 of 5 (Blender, Qwen, Meshy). The failure is reported with the provider named - the task's own requirement.

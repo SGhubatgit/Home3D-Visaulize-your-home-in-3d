@@ -1,0 +1,10 @@
+CAUGHT | placement_for trusts the model again | restored sha1-identical = True ty.py::test_every_way_of_building_a_plan_item_applies_the_rule
+CAUGHT | the plan item no longer corrects itself | restored sha1-identical = True ty.py::test_the_plan_a_small_model_wrote_still_puts_every_piece_in_the_room
+CAUGHT | a bogus support is kept on a floor piece | restored sha1-identical = True ty.py::test_every_way_of_building_a_plan_item_applies_the_rule
+CAUGHT | a rug is no longer floor-bound | restored sha1-identical = True ty.py::test_the_plan_a_small_model_wrote_still_puts_every_piece_in_the_room
+CAUGHT | a vase is wrongly floor-bound | restored sha1-identical = True ty.py::test_pieces_that_do_rest_on_surfaces_still_do[vase]
+CAUGHT | the filler-cube check is removed | restored sha1-identical = True ty.py::test_the_plan_a_small_model_wrote_still_puts_every_piece_in_the_room
+CAUGHT | the height band is removed | restored sha1-identical = True ty.py::test_an_impossible_height_is_fixed_but_a_real_footprint_survives
+CAUGHT | a real footprint is thrown away with the filler | restored sha1-identical = True ty.py::test_a_wrong_height_does_not_cost_a_real_footprint
+CAUGHT | the size guard is applied to every type | restored sha1-identical = True ty.py::test_a_type_with_no_size_of_its_own_is_left_alone
+9/9 caught
